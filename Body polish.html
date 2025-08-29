@@ -1,0 +1,270 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOV Beauty - Our Products</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #fffaf7;
+            color: #333;
+        }
+
+        h1 {
+            color: turquoise;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        p {
+            color: rgb(30, 18, 0);
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            padding: 15px 70px;
+            background-color: #f5e1da;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #d86b6b;
+            font-family: Great Vibes;
+        }
+
+        .logo span {
+            color: #333;
+            font-family: Sacramento;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #d86b6b;
+        }
+
+        button {
+            background-color: turquoise;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: burlywood;
+        }
+
+        /* Product Container */
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #fdf1ec;
+        }
+
+        .product-card {
+            width: 300px;
+            height: 700px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            margin: 10px 0 5px;
+            color: #333;
+        }
+
+        .product-card p {
+            color: #555;
+            font-size: 14px;
+            padding: 0 10px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: rgb(236, 218, 194);
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: rgb(5, 0, 4);
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        footer a:hover {
+            color: #fbb892;
+        }
+
+        /* Centered Intro Section */
+        .intro {
+            text-align: center;
+            margin: 30px auto;
+            max-width: 800px;
+        }
+
+        .intro h1 {
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            margin-bottom: 10px;
+        }
+
+        /* Hide hidden products initially */
+        .hidden {
+            display: none;
+        }
+
+        /* Center the view more button */
+        .viewmore {
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">LOV <span>Beauty</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="About us.html">About</a>
+            <a href="Body polish.html">Products</a>
+            <a href="Contact us.html">Contact</a>
+                        <a href="payment.html">Payment</a>
+        </nav>
+    </header>
+
+    <!-- Main Title (Centered) -->
+    <div class="intro">
+        <h1>Body Polish - LOV Beauty</h1>
+        <p>LOV Beauty's Body Polish gently removes dead skin cells while moisturizing deeply, leaving your skin silky smooth and radiant.</p>
+        <p>Made with organic sugar crystals, nourishing oils, and vitamin-rich extracts, it’s the perfect addition to your skincare routine.</p>
+    </div>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="product-card">
+            <h2>Our Products</h2>
+            <img src="23.png" alt="LOV Beauty Lotion">
+            <h3>Corology</h3>
+            <p>If you'd like to have good skin use Corology to help.</p>
+            <p>RWF 10,000</p>
+            <a href="payment.html"><button>Buy Now</button></a> <!-- Link to payment page -->
+        </div>
+
+        <div class="product-card">
+            <img src="images (5).jpg" alt="LOV Beauty Lotion">
+            <h3>Everdrop</h3>
+            <p>If you have dry skin use Everdrop to make your skin glow.</p>
+            <p>RWF 6,000</p>
+            <a href="payment.html"><button>Buy Now</button></a> <!-- Link to payment page -->
+        </div>
+
+        <div class="product-card">
+            <img src="images (3).jpg" alt="LOV Beauty Lotion">
+            <h3>La vie est belle</h3>
+            <p>When you have pimples, La vie est belle makes them go away.</p>
+            <p>RWF 5,000</p>
+            <a href="payment.html"><button>Buy Now</button></a> <!-- Link to payment page -->
+        </div>
+
+        <!-- Hidden Products (show later) -->
+        <div class="product-card hidden">
+            <img src="Screenshot 2025-08-28 123751.png" alt="LOV Beauty Lotion">
+            <h3>Glow Mist</h3>
+            <p>A refreshing mist that hydrates and nourishes your skin instantly.</p>
+            <p>RWF 8,000</p>
+            <a href="payment.html"><button>Buy Now</button></a> <!-- Link to payment page -->
+        </div>
+
+        <div class="product-card hidden">
+            <img src="128518845-2-Velvet_20Touch.webp" alt="LOV Beauty Lotion">
+            <h3>Velvet Touch</h3>
+            <p>Leaves your skin soft, silky, and nourished all day long.</p>
+            <p>RWF 12,000</p>
+            <a href="payment.html"><button>Buy Now</button></a> <!-- Link to payment page -->
+        </div>
+
+        <div class="product-card hidden">
+            <img src="1687340927-glazing-milk-transparent_1024x.avif" alt="LOV Beauty Lotion">
+            <h3>Rhode</h3>
+            <p>Rhode is all about minimal, hydrating skincare that makes your skin look glowy, plump, and healthy.</p>
+            <p>RWF 20,000</p>
+            <a href="payment.html"><button>Buy Now</button></a> <!-- Link to payment page -->
+        </div>
+    </section>
+
+    <!-- View More button placed OUTSIDE the products grid -->
+    <div class="viewmore">
+        <button id="viewMoreBtn">View More</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 LOV Beauty. All rights reserved.</p>
+        <p>📍Kibagabaga, Kigali, Rwanda | ☎️ +250 781 324 264 | ✉️ info@lovbeauty.rwa</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+    </footer> 
+
+    <script>
+        // JavaScript for "View More"
+        const viewMoreBtn = document.getElementById("viewMoreBtn");
+        const hiddenProducts = document.querySelectorAll(".product-card.hidden");
+
+        viewMoreBtn.addEventListener("click", () => {
+            hiddenProducts.forEach(product => product.classList.remove("hidden"));
+            viewMoreBtn.style.display = "none"; // hide button after clicked
+        });
+    </script>
+
+</body>
+</html>
